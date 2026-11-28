@@ -1,21 +1,46 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eyecryl Phakic · Practice Development</title>
-  <style>
-    body { margin: 0; font-family: Arial, sans-serif; background: #f4f5f7; }
-    header { padding: 16px 24px; background: #0b2a4a; color: #fff; }
-    header h1 { margin: 0; font-size: 20px; }
-    .marco { padding: 16px; }
-    iframe { display: block; margin: 0 auto; width: 80%; aspect-ratio: 16 / 9.6; height: auto; border: 0; background: #fff; }
-  </style>
-</head>
-<body>
-  <header><h1>Eyecryl Phakic · Iberia — Practice Development</h1></header>
-  <div class="marco">
-    <iframe title="Pratice_Development_Eyecryl Phakic _ 20261128" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=2840cf21-d105-47c7-9e85-846d3fb784a3&autoAuth=true&ctid=a2820c85-e217-4169-9b1a-0d589ad7f173" frameborder="0" allowFullScreen="true"></iframe>
-  </div>
-</body>
-</html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F8F9FB">
+<title>Eyecryl Phakic · Spain — Practice Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  window.EMBED_URL = "https://app.powerbi.com/reportEmbed?reportId=2840cf21-d105-47c7-9e85-846d3fb784a3&autoAuth=true&ctid=a2820c85-e217-4169-9b1a-0d589ad7f173";
+
+  /* OPTIONAL: page IDs for the navigation buttons.
+     Leave "" if you don't have them: the buttons will hide
+     and you can still navigate with Power BI's own tabs. */
+  window.PAGES = [
+    { name: "Cover",            id: "" },
+    { name: "Total Business",   id: "" },
+    { name: "Top Users",        id: "" },
+    { name: "Marketing Budget", id: "" }
+  ];
+</script>
+<style>
+  :root{
+    --bg:#F8F9FB; --ink:#1F2430; --muted:#6B7380; --navy:#12239E; --blue:#118DFF;
+    --line:#E3E7EE; --card:#FFFFFF;
+    --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+    --safe-l:env(safe-area-inset-left,0px); --safe-r:env(safe-area-inset-right,0px);
+  }
+  *{box-sizing:border-box;min-width:0}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+    font:15px/1.4 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:calc(10px + var(--safe-t)) calc(20px + var(--safe-r)) 10px calc(20px + var(--safe-l));
+    background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  .brand{display:flex;flex-direction:column;line-height:1.15}
+  .eyebrow{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  .title{font-size:19px;font-weight:700;color:var(--ink);white-space:nowrap}
+  .title span{font-weight:400;color:var(--navy)}
+  .actions{display:flex;align-items:center;gap:8px}
+  nav.pages{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.pages::-webkit-scrollbar{display:none}
+  .chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+    font:500 13px Inter,system-ui,sans-serif;padding:0 14px;height:40px;border-radius:20px;cursor:pointer;white-space:nowrap}
+  .chip:hover{border-color:var(--blue);color:var(--navy)}
+  .chip[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff}
